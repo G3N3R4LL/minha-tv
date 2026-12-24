@@ -1,14 +1,14 @@
 {
- "versao": "1.4",
+ "versao": "1.5",
  "base": 1,
- "js": "app-1.4.js",
- "css": "app-1.4.css",
- "tamanho": 91161,
+ "js": "app-1.5.js",
+ "css": "app-1.5.css",
+ "tamanho": 97185,
  "novidades": [
-  "Esquerda e direita passam para o canal vizinho",
-  "Se o canal trava, troca de versão sozinho e lembra",
-  "SporTV e ESPN extras só aparecem com jogo",
-  "Vermelho: informação. Verde: versão. Azul: duas telas",
-  "Filmes e séries: o que já viu e onde parou"
+  "Eventos e canais sem sinal saem da lista e vão para pastas",
+  "Testa os canais sozinho, uma vez por dia",
+  "Prepara o canal em que você parou, para abrir mais rápido",
+  "Duas telas em três formatos, no botão azul",
+  "YouTube no botão verde (pede a base nova)"
  ]
 }
