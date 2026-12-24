@@ -1,13 +1,13 @@
 {
- "versao": "1.9",
+ "versao": "1.10",
  "base": 1,
- "js": "app-1.9.js",
- "css": "app-1.9.css",
- "tamanho": 113764,
+ "js": "app-1.10.js",
+ "css": "app-1.10.css",
+ "tamanho": 118686,
  "novidades": [
-  "O canal não corre mais para alcançar o ao vivo: mantém e continua",
-  "Reserva de vídeo maior nos canais que não são de jogo",
-  "Botão vermelho no canal: avisar que está travando troca o sinal",
-  "Nada mais usa sua lista por trás enquanto você assiste"
+  "Pausa ao vivo: pause, saia e continue de onde parou",
+  "Depois de voltar, a direita avança 30 segundos",
+  "O canal não corre mais para alcançar o ao vivo",
+  "Botão vermelho na lista: avisar que o canal está travando"
  ]
 }
