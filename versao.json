@@ -1,13 +1,13 @@
 {
- "versao": "1.10",
+ "versao": "1.11",
  "base": 1,
- "js": "app-1.10.js",
- "css": "app-1.10.css",
- "tamanho": 118686,
+ "js": "app-1.11.js",
+ "css": "app-1.11.css",
+ "tamanho": 119730,
  "novidades": [
-  "Pausa ao vivo: pause, saia e continue de onde parou",
-  "Depois de voltar, a direita avança 30 segundos",
-  "O canal não corre mais para alcançar o ao vivo",
-  "Botão vermelho na lista: avisar que o canal está travando"
+  "Voltar uma vez: volta para o canal em que você estava",
+  "Voltar duas vezes: pergunta se quer sair",
+  "Botão azul: alterna entre os dois últimos canais",
+  "Duas telas saiu: esta TV só mostra um vídeo por vez"
  ]
 }
