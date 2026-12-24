@@ -1,14 +1,13 @@
 {
- "versao": "1.8",
+ "versao": "1.9",
  "base": 1,
- "js": "app-1.8.js",
- "css": "app-1.8.css",
- "tamanho": 112067,
+ "js": "app-1.9.js",
+ "css": "app-1.9.css",
+ "tamanho": 113764,
  "novidades": [
-  "Muito mais resistente a travadas e quedas",
-  "Ao vivo com o menor atraso",
-  "Próximo canal fica pronto antes de você apertar",
-  "Filme que cai volta de onde parou",
-  "Relatório do sinal, em Opções, Vídeo"
+  "O canal não corre mais para alcançar o ao vivo: mantém e continua",
+  "Reserva de vídeo maior nos canais que não são de jogo",
+  "Botão vermelho no canal: avisar que está travando troca o sinal",
+  "Nada mais usa sua lista por trás enquanto você assiste"
  ]
 }
