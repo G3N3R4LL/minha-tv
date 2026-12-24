@@ -1,12 +1,14 @@
 {
- "versao": "1.7",
+ "versao": "1.8",
  "base": 1,
- "js": "app-1.7.js",
- "css": "app-1.7.css",
- "tamanho": 104569,
+ "js": "app-1.8.js",
+ "css": "app-1.8.css",
+ "tamanho": 112067,
  "novidades": [
-  "Aba 24 horas mostra todos os canais juntos",
-  "Reconhece mais nomes de canais 24 horas",
-  "Pausa em um canal manda ele ou o grupo todo para 24 horas"
+  "Muito mais resistente a travadas e quedas",
+  "Ao vivo com o menor atraso",
+  "Próximo canal fica pronto antes de você apertar",
+  "Filme que cai volta de onde parou",
+  "Relatório do sinal, em Opções, Vídeo"
  ]
 }
