@@ -1,12 +1,14 @@
 {
- "versao": "1.2",
+ "versao": "1.3",
  "base": 1,
- "js": "app.js",
- "css": "app.css",
- "tamanho": 70595,
+ "js": "app-1.3.js",
+ "css": "app-1.3.css",
+ "tamanho": 90946,
  "novidades": [
-  "Guia e barras mostram quanto já passou e quanto falta",
-  "SporTV e ESPN primeiro; Premiere e outros depois dos filmes",
-  "Acerto do horário do guia, em Opções, Vídeo"
+  "Se o canal trava, troca de versão sozinho e lembra",
+  "SporTV e ESPN extras só aparecem com jogo",
+  "Botão vermelho: informação. Azul: duas telas (teste)",
+  "Filmes e séries: o que já viu e onde parou",
+  "Gravar no pendrive (pede a base nova)"
  ]
 }
