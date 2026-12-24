@@ -1,14 +1,14 @@
 {
- "versao": "1.3",
+ "versao": "1.4",
  "base": 1,
- "js": "app-1.3.js",
- "css": "app-1.3.css",
- "tamanho": 90946,
+ "js": "app-1.4.js",
+ "css": "app-1.4.css",
+ "tamanho": 91161,
  "novidades": [
+  "Esquerda e direita passam para o canal vizinho",
   "Se o canal trava, troca de versão sozinho e lembra",
   "SporTV e ESPN extras só aparecem com jogo",
-  "Botão vermelho: informação. Azul: duas telas (teste)",
-  "Filmes e séries: o que já viu e onde parou",
-  "Gravar no pendrive (pede a base nova)"
+  "Vermelho: informação. Verde: versão. Azul: duas telas",
+  "Filmes e séries: o que já viu e onde parou"
  ]
 }
