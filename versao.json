@@ -1,14 +1,12 @@
 {
- "versao": "1.6",
+ "versao": "1.7",
  "base": 1,
- "js": "app-1.6.js",
- "css": "app-1.6.css",
- "tamanho": 103484,
+ "js": "app-1.7.js",
+ "css": "app-1.7.css",
+ "tamanho": 104569,
  "novidades": [
-  "Alerta: escolha 15, 5 ou 1 minuto antes",
-  "Gravação: escolha quando começa e quando para",
-  "Nova aba 24 horas",
-  "Conteúdo escondido abre só com o seu código",
-  "Esquerda e direita também passam dentro das pastas"
+  "Aba 24 horas mostra todos os canais juntos",
+  "Reconhece mais nomes de canais 24 horas",
+  "Pausa em um canal manda ele ou o grupo todo para 24 horas"
  ]
 }
