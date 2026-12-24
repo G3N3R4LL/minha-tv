@@ -1,13 +1,12 @@
 {
- "versao": "1.12",
+ "versao": "1.13",
  "base": 1,
- "js": "app-1.12.js",
- "css": "app-1.12.css",
- "tamanho": 124624,
+ "js": "app-1.13.js",
+ "css": "app-1.13.css",
+ "tamanho": 132090,
  "novidades": [
-  "Correria da imagem: canais comuns agora usam o sinal em pedaços",
-  "Botão mudo abre as opções de som",
-  "5 caixas ou só as da frente, quando o sinal tiver",
-  "Filmes: seta para cima ou para baixo troca som e idioma"
+  "Home theater LG: conecte pelo menu de som e use o volume do controle da TV",
+  "Trocar efeito de som e som 3D do LG pelo app",
+  "Procurar a versão do canal com o melhor som"
  ]
 }
