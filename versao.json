@@ -1,14 +1,14 @@
 {
- "versao": "1.5",
+ "versao": "1.6",
  "base": 1,
- "js": "app-1.5.js",
- "css": "app-1.5.css",
- "tamanho": 97185,
+ "js": "app-1.6.js",
+ "css": "app-1.6.css",
+ "tamanho": 103484,
  "novidades": [
-  "Eventos e canais sem sinal saem da lista e vão para pastas",
-  "Testa os canais sozinho, uma vez por dia",
-  "Prepara o canal em que você parou, para abrir mais rápido",
-  "Duas telas em três formatos, no botão azul",
-  "YouTube no botão verde (pede a base nova)"
+  "Alerta: escolha 15, 5 ou 1 minuto antes",
+  "Gravação: escolha quando começa e quando para",
+  "Nova aba 24 horas",
+  "Conteúdo escondido abre só com o seu código",
+  "Esquerda e direita também passam dentro das pastas"
  ]
 }
