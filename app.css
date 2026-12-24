@@ -8,7 +8,7 @@
 .f{background:var(--a)!important;color:var(--oa)!important}
 .f .mu,.f.mu{color:var(--oa)!important}
 .mu{color:var(--m)}
-.bar{height:3px;background:var(--w2);border-radius:2px;overflow:hidden}
+.bar{height:7px;flex:none;background:var(--w2);border-radius:4px;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--a)}
 .f .bar{background:rgba(128,128,128,.45)}.f .bar i{background:var(--oa)}
 /* fundos sobre o video */
@@ -31,7 +31,7 @@
 .row{left:80px;bottom:50px;height:72px;display:flex;transition:transform .22s}
 .tile{width:292px;height:72px;margin-right:10px;padding:0 20px;border-radius:var(--r);display:flex;flex-direction:column;justify-content:center;flex:none}
 .tile div:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tile b{font-weight:650;margin-right:12px}.tile .bar{margin-top:9px}
+.tile b{font-weight:650;margin-right:12px}.tile .bar{margin-top:9px;height:5px}
 /* linhas */
 .li{min-height:68px;margin-bottom:4px;padding:0 24px;display:flex;align-items:center;border-radius:var(--r)}
 .li strong{width:84px;flex:none;font-weight:650}.li div{flex:1}.li .pr{font-size:.85em;margin-top:1px}
@@ -110,3 +110,10 @@
 .cap{overflow:hidden}
 
 .anim .dlg.in{animation:none}
+
+/* quanto do programa ja passou */
+.gr .foi{position:absolute;left:0;top:0;height:100%;background:var(--w2);border-right:3px solid var(--a);z-index:-1}
+.gr>*{z-index:0}
+.gr>.on{background:var(--w1)}
+.gr .f .foi{background:rgba(128,128,128,.42);border-color:var(--oa)}
+.agora{top:536px;transform:translateX(-50%);padding:2px 14px;border-radius:var(--r);background:var(--a);color:var(--oa);font-weight:650;font-size:.85em}

@@ -1,14 +1,12 @@
 {
- "versao": "1.1",
+ "versao": "1.2",
  "base": 1,
  "js": "app.js",
  "css": "app.css",
- "tamanho": 69542,
+ "tamanho": 70595,
  "novidades": [
-  "Canais na sua ordem, cada um uma vez só",
-  "Escolha da versão: HD, Full HD ou 4K",
-  "Jogos: só partidas de verdade",
-  "Filmes e séries por categoria, com capas",
-  "Favoritos e canais escondidos"
+  "Guia e barras mostram quanto já passou e quanto falta",
+  "SporTV e ESPN primeiro; Premiere e outros depois dos filmes",
+  "Acerto do horário do guia, em Opções, Vídeo"
  ]
 }
