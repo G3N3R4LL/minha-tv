@@ -1,13 +1,13 @@
 {
- "versao": "1.18",
+ "versao": "1.19",
  "base": 1,
- "js": "app-1.18.js",
- "css": "app-1.18.css",
- "tamanho": 156690,
+ "js": "app-1.19.js",
+ "css": "app-1.19.css",
+ "tamanho": 157944,
  "novidades": [
-  "4K: o app agora pede o modo 4K à TV ao abrir o canal",
-  "Uma falha não derruba mais o canal para Full HD por um dia",
-  "Canais em 4K: Medir todos agora mostra quais são 4K de verdade",
-  "Por que este canal não está em 4K? Diagnóstico na tela"
+  "Troca de canal mais rápida: a imagem entra com menos espera",
+  "O app não troca mais de versão no meio do canal para melhorar a imagem",
+  "Canal que trava em 4K abre direto na versão firme",
+  "A melhor imagem é aprendida antes, inclusive dos canais vizinhos"
  ]
 }
