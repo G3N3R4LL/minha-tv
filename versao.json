@@ -1,14 +1,13 @@
 {
- "versao": "1.20",
+ "versao": "1.21",
  "base": 1,
- "js": "app-1.20.js",
- "css": "app-1.20.css",
- "tamanho": 168568,
+ "js": "app-1.21.js",
+ "css": "app-1.21.css",
+ "tamanho": 250181,
  "novidades": [
-  "Abre no sinal mais rápido e melhora a imagem depois, sem travar",
-  "Se um sinal demora 3 segundos, tenta outro ao mesmo tempo",
-  "Faxina e seleção premium: só os canais bons, em Opções, Canais",
-  "Dublado primeiro, mesmo que custe o 4K",
-  "A etiqueta avisa quando o 4K é só no nome"
+  "Filtro de imagem em Opções, Vídeo: automático, futebol, filme ou cores vivas, usando os ajustes da própria TV",
+  "Compare sem e com o filtro. Ao desligar, os ajustes da TV voltam como eram",
+  "Verificar sozinho agora confere a seleção premium uma vez por dia: tira os canais ruins e traz de volta os que melhorarem",
+  "Ao trocar de canal, a imagem tem prioridade sobre o guia"
  ]
 }
