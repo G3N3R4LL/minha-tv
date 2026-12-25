@@ -1,13 +1,14 @@
 {
- "versao": "1.19",
+ "versao": "1.20",
  "base": 1,
- "js": "app-1.19.js",
- "css": "app-1.19.css",
- "tamanho": 157944,
+ "js": "app-1.20.js",
+ "css": "app-1.20.css",
+ "tamanho": 168568,
  "novidades": [
-  "Troca de canal mais rápida: a imagem entra com menos espera",
-  "O app não troca mais de versão no meio do canal para melhorar a imagem",
-  "Canal que trava em 4K abre direto na versão firme",
-  "A melhor imagem é aprendida antes, inclusive dos canais vizinhos"
+  "Abre no sinal mais rápido e melhora a imagem depois, sem travar",
+  "Se um sinal demora 3 segundos, tenta outro ao mesmo tempo",
+  "Faxina e seleção premium: só os canais bons, em Opções, Canais",
+  "Dublado primeiro, mesmo que custe o 4K",
+  "A etiqueta avisa quando o 4K é só no nome"
  ]
 }
