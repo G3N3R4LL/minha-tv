@@ -1,12 +1,14 @@
 {
- "versao": "1.14",
+ "versao": "1.16",
  "base": 1,
- "js": "app-1.14.js",
- "css": "app-1.14.css",
- "tamanho": 133205,
+ "js": "app-1.16.js",
+ "css": "app-1.16.css",
+ "tamanho": 147880,
  "novidades": [
-  "Nova página em Opções: Som e home theater",
-  "Home theater LG: conecte e use o volume do controle da TV",
-  "Procurar a versão do canal com o melhor som"
+  "Duas listas: juntas ou só uma, em Opções, Listas",
+  "Comparar as listas: canais, 4K, telas e vencimento",
+  "A segunda lista vira reserva quando o sinal cai",
+  "Imagem máxima: o app mede as versões e fica com a mais limpa",
+  "Mostra a resolução que chega de verdade e a lista de canais em 4K"
  ]
 }
