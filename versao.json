@@ -1,12 +1,13 @@
 {
- "versao": "1.17",
+ "versao": "1.18",
  "base": 1,
- "js": "app-1.17.js",
- "css": "app-1.17.css",
- "tamanho": 150275,
+ "js": "app-1.18.js",
+ "css": "app-1.18.css",
+ "tamanho": 156690,
  "novidades": [
-  "A Lista 2 entra sozinha, sem digitar nada",
-  "As duas listas juntas: melhor imagem de cada canal e reserva quando o sinal cai",
-  "Troca e comparação das listas em Opções, Listas"
+  "4K: o app agora pede o modo 4K à TV ao abrir o canal",
+  "Uma falha não derruba mais o canal para Full HD por um dia",
+  "Canais em 4K: Medir todos agora mostra quais são 4K de verdade",
+  "Por que este canal não está em 4K? Diagnóstico na tela"
  ]
 }
