@@ -1,12 +1,14 @@
 {
- "versao": "1.22",
+ "versao": "1.23",
  "base": 1,
- "js": "app-1.22.js",
- "css": "app-1.22.css",
- "tamanho": 257081,
+ "js": "app-1.23.js",
+ "css": "app-1.23.css",
+ "tamanho": 260208,
  "novidades": [
-  "Filtro de imagem não depende mais da opção IP Remoto: o app tenta três caminhos para mudar a imagem da TV",
-  "Se a TV pedir permissão para o app Minha TV, escolha Permitir",
-  "Se nenhum caminho funcionar, aparece um código para me contar"
+  "Canal travou? O app prepara outro sinal na hora e troca assim que ele estiver pronto",
+  "Canais que engasgam passam a abrir com mais reserva",
+  "O app lembra por semanas quais sinais são firmes e evita os que falham mais",
+  "Sinal de servidor lento vai para o fim da fila",
+  "Relatório do sinal mostra o pior horário e as falhas de cada lista"
  ]
 }
