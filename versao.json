@@ -1,13 +1,12 @@
 {
- "versao": "1.21",
+ "versao": "1.22",
  "base": 1,
- "js": "app-1.21.js",
- "css": "app-1.21.css",
- "tamanho": 250181,
+ "js": "app-1.22.js",
+ "css": "app-1.22.css",
+ "tamanho": 257081,
  "novidades": [
-  "Filtro de imagem em Opções, Vídeo: automático, futebol, filme ou cores vivas, usando os ajustes da própria TV",
-  "Compare sem e com o filtro. Ao desligar, os ajustes da TV voltam como eram",
-  "Verificar sozinho agora confere a seleção premium uma vez por dia: tira os canais ruins e traz de volta os que melhorarem",
-  "Ao trocar de canal, a imagem tem prioridade sobre o guia"
+  "Filtro de imagem não depende mais da opção IP Remoto: o app tenta três caminhos para mudar a imagem da TV",
+  "Se a TV pedir permissão para o app Minha TV, escolha Permitir",
+  "Se nenhum caminho funcionar, aparece um código para me contar"
  ]
 }

@@ -1,0 +1,124 @@
+/* App da TV. Tela fixa de 1920x1080. Compativel com o navegador do Tizen 6.5. Sem desfoque: o video da TV fica em outra camada. */
+.app{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#000;transform-origin:0 0;color:var(--t);font-family:var(--f),Arial,sans-serif;font-weight:450;line-height:1.25;user-select:none;-webkit-user-select:none}
+.app *{box-sizing:border-box;margin:0;min-width:0}
+#vid,.ly{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#ui,#up,#gl{font-size:calc(27px*var(--k))}
+#ui>*,#up>*,#gl>*{position:absolute}
+.app .ly .cut{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.f{background:var(--a)!important;color:var(--oa)!important}
+.f .mu,.f.mu{color:var(--oa)!important}
+.mu{color:var(--m)}
+.bar{height:7px;flex:none;background:var(--w2);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--a)}
+.f .bar{background:rgba(128,128,128,.45)}.f .bar i{background:var(--oa)}
+/* fundos sobre o video */
+.sT{left:0;top:0;width:1920px;height:260px;background:linear-gradient(to bottom,var(--b8),var(--b0))}
+.sB{left:0;bottom:0;width:1920px;height:560px;background:linear-gradient(to top,var(--b9),var(--b8) 28%,var(--b0))}
+.sG{left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,var(--b7) 0,var(--b4) 30%,var(--gd) 54%,var(--gd))}
+.sL{left:0;top:0;width:1500px;height:1080px;background:linear-gradient(to right,var(--b9),var(--b8) 48%,var(--b0))}
+.sR{right:0;top:0;width:1300px;height:1080px;background:linear-gradient(to left,var(--b9),var(--b9) 52%,var(--b0))}
+.sA{left:0;top:0;width:1920px;height:1080px;background:var(--b9)}
+.nav{left:80px;top:46px;width:1760px;height:52px;display:flex;align-items:center}
+.nav b{font-size:1.1em;margin-right:44px;white-space:nowrap;font-weight:650}
+.nav span{padding:0 20px;height:48px;line-height:48px;border-radius:var(--r);margin-right:4px;white-space:nowrap;color:var(--m)}
+.nav span.on{color:var(--t);font-weight:650}
+.nav time{margin-left:auto;font-weight:600}
+.hero{left:80px;width:1100px}
+.hero h1{font-size:2em;line-height:1.08;font-weight:650;margin:6px 0 12px;letter-spacing:-.01em}
+.hero p{line-height:1.4;margin-top:12px;height:2.8em;overflow:hidden}
+.meta{display:flex;align-items:center}.meta>*{margin-right:20px}.meta .bar{width:260px}
+/* faixa de canais */
+.row{left:80px;bottom:50px;height:72px;display:flex;transition:transform .22s}
+.tile{width:292px;height:72px;margin-right:10px;padding:0 20px;border-radius:var(--r);display:flex;flex-direction:column;justify-content:center;flex:none}
+.tile div:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile b{font-weight:650;margin-right:12px}.tile .bar{margin-top:9px;height:5px}
+/* linhas */
+.li{min-height:68px;margin-bottom:4px;padding:0 24px;display:flex;align-items:center;border-radius:var(--r)}
+.li strong{width:84px;flex:none;font-weight:650}.li div{flex:1}.li .pr{font-size:.85em;margin-top:1px}
+.li em{font-style:normal;font-size:.88em;margin-left:18px;flex:none}
+.vlist{left:56px;top:138px;width:760px;height:892px;overflow:hidden}
+.vin{transition:transform .18s}.vlist .li{height:76px}
+/* guia */
+.gh{left:80px;top:534px;width:1760px;height:44px;color:var(--m);font-size:.85em}
+.gh span{position:absolute;top:4px}
+.gr{left:80px;width:1760px;height:70px}
+.gr>*{position:absolute;top:0;height:65px;border-radius:var(--r);background:var(--w1);padding:0 16px;line-height:65px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.gr>.on{background:var(--w2)}
+.gc{left:0;width:320px;background:none!important;padding-left:0!important}
+.gc b{display:inline-block;width:74px;font-weight:650}
+.now{width:10px;height:10px;border-radius:5px;background:var(--a);top:564px}
+.pill{display:inline-block;padding:1px 12px;border-radius:var(--r);background:var(--a);color:var(--oa);font-weight:600;font-size:.8em;line-height:1.5;white-space:nowrap;vertical-align:middle}
+.f .pill{background:var(--oa);color:var(--a)}
+/* painel lateral */
+.side{right:0;top:0;width:760px;height:1080px;padding:140px 80px 0 0}
+.side h2,.lib h2{font-size:1.5em;font-weight:650;margin:0 0 22px 24px}
+.side h3{font-size:.9em;font-weight:500;color:var(--m);margin:30px 0 10px 24px}
+.side .li,.lib .li{min-height:80px}.two{display:flex}.two .li{flex:1;height:100px;display:block;padding:18px 24px}
+.rt{display:flex;align-items:center;height:46px;padding:0 24px}.rt b{width:110px;flex:none;font-weight:500}.rt .bar{flex:1;height:4px}.rt em{font-style:normal;width:150px;text-align:right;flex:none}
+.lib{left:56px;top:140px;width:1808px}
+.toast{right:80px;top:128px;max-width:900px;padding:16px 26px;background:var(--p);border-radius:var(--r);font-weight:600}
+.toast.tl{right:auto;left:80px;top:auto;bottom:54px}.toast.tb{top:auto;bottom:54px}
+.toast small{display:block;font-size:.88em;font-weight:450;color:var(--m)}
+.modes{display:flex;margin:10px 0 0 -14px}.modes span{padding:5px 14px;border-radius:var(--r);font-size:.88em;color:var(--m);font-weight:450}
+/* faixa ao trocar de canal */
+.zap{left:80px;bottom:50px;width:1760px;display:flex;align-items:flex-end}
+.zap strong{font-size:2.5em;line-height:1;font-weight:600;margin-right:34px}
+.zap .mid{flex:1}.zap .tt{font-size:1.2em;font-weight:650;margin-bottom:12px}
+.zap .nx{width:400px;margin-left:56px}
+.veil{left:0;top:0;width:1920px;height:1080px;background:rgba(0,0,0,.55)}
+.dlg{left:600px;top:540px;transform:translateY(-50%);width:720px;padding:42px 24px 28px;background:var(--b);border-radius:var(--r)}
+.dlg h2{font-size:1.4em;margin:0 24px 4px;font-weight:650}.dlg>.mu{margin:0 24px}.dlg p{margin:16px 24px 22px;line-height:1.4}
+.say{line-height:1.45;padding:10px 24px}.say.me{color:var(--m)}
+/* opcoes */
+.oc{left:56px;top:140px;width:400px}.oc .on{color:var(--t);font-weight:650;background:var(--w1)}
+.oi{left:520px;top:140px;width:880px}
+.oi .li em{margin-left:auto;font-size:1em;display:flex;align-items:center}
+.oi u{text-decoration:none;opacity:.55;padding:0 14px}
+.dot{width:24px;height:24px;border-radius:12px;margin-right:12px;border:2px solid rgba(255,255,255,.55)}
+.oh{padding:0 24px;margin-top:22px;line-height:1.45}
+.oh .bar{height:5px;margin-top:20px}
+.oh li{margin:6px 0 0 24px}
+.rem{left:1530px;top:150px;width:220px}
+.off{left:0;top:0;width:1920px;height:1080px;background:#000}
+.boot{left:0;top:0;width:1920px;height:1080px;background:var(--b);display:flex;align-items:center;justify-content:center;flex-direction:column}
+.boot b{font-size:2.6em;font-weight:600}.boot .bar{width:260px;margin-top:30px}
+.boot i{animation:bt 1.5s ease-out both}@keyframes bt{from{width:4%}to{width:100%}}
+.anim .in{animation:in .26s ease-out both}@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.app:not(.anim) *{transition:none!important}
+@media (prefers-reduced-motion:reduce){.app *{animation:none!important;transition:none!important}.boot i{width:100%}}
+
+/* a seguir: apagado ate comecar, depois acende */
+.dim{opacity:.55}
+.dim .mu{color:inherit}
+.hero small,.zap small{font-size:.85em;margin-left:10px;opacity:.8}
+.lit{animation:lit 1.5s ease-out both}
+@keyframes lit{from{opacity:.55;transform:translate(var(--fx,900px),var(--fy,0px))}to{opacity:1;transform:none}}
+.app:not(.anim) .lit{animation:none}
+.zap{align-items:flex-start}.zap strong{margin-top:6px}
+.zap .z1{flex:1 1 0;margin-right:60px}.zap .z1:last-child{margin-right:0}
+.cap{width:206px;height:300px;padding:20px 18px;border-radius:var(--r);color:#fff;display:flex;flex-direction:column;overflow:hidden;background-image:linear-gradient(to top,rgba(0,0,0,.45),rgba(0,0,0,.05))}
+#gl .cap b{font-size:1em;line-height:1.15;font-weight:650;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.cap span{margin-top:auto;font-size:.78em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cf{box-shadow:0 0 0 4px var(--b),0 0 0 9px var(--a)}
+.fcnt{right:80px;top:146px}
+
+.ly{pointer-events:none}.ly>*{pointer-events:auto}
+.cats{left:56px;top:138px;width:420px}.cats .li{min-height:72px}.cats .on{color:var(--t);font-weight:650;background:var(--w1)}
+.cats .big{width:380px;border-radius:var(--r);margin-left:24px}
+.cap img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;border-radius:var(--r);opacity:0}
+.cap.ok img{opacity:1}
+.cap{overflow:hidden}
+
+.anim .dlg.in{animation:none}
+
+/* quanto do programa ja passou */
+.gr .foi{position:absolute;left:0;top:0;height:100%;background:var(--w2);border-right:3px solid var(--a);z-index:-1}
+.gr>*{z-index:0}
+.gr>.on{background:var(--w1)}
+.gr .f .foi{background:rgba(128,128,128,.42);border-color:var(--oa)}
+.agora{top:536px;transform:translateX(-50%);padding:2px 14px;border-radius:var(--r);background:var(--a);color:var(--oa);font-weight:650;font-size:.85em}
+
+.lib .vin{height:auto;max-height:680px}
+.nav .rec{font-style:normal;margin-left:auto;padding:4px 16px;border-radius:var(--r);background:#c62828;color:#fff;font-weight:600;font-size:.85em}.nav .rec+time{margin-left:28px}
+
+.vz{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;background:linear-gradient(to top,rgba(0,0,0,.88),rgba(0,0,0,0))}.vz em{font-style:normal;color:#fff;font-weight:600;font-size:.76em;display:block}.vz .bar{margin-top:6px;height:6px;background:rgba(255,255,255,.3)}.vz .bar i{background:#fff}
